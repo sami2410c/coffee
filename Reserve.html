@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .book-table {
+  display: flex;
+   /* form left, img right */
+  gap: 20px;
+  align-items: center;
+  padding: 50px;
+  background: #ffffff; /* halka coffee tone background */
+}
+
+.book-table .form-side {
+  width: 70%;
+  background: #ffffff; /* halka coffee tone background */
+  padding: 30px;
+  border-radius: 10px;
+  /* box-shadow: 0 4px 15px rgba(0,0,0,0.1); */
+}
+
+.book-table .form-side h2 {
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #3c2f2f;
+}
+
+.book-table form input,
+.book-table form select,
+.book-table form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+}
+
+.book-table form button {
+  width: 100%;
+  padding: 12px;
+  background: #3c2f2f; /* coffee color */
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-table form button:hover {
+  background-color: rgb(171, 127, 71);
+}
+
+
+
+.book-table .image-side {
+  display: flex;
+  gap: 15px;
+     /* dono images ke beech ka gap */
+}
+
+.book-table .image-side img {
+  width: 50%;           /* dono equal size mai */
+  border-radius: 10px;
+  object-fit: cover;
+  height: 500px;
+}
+ @media (max-width: 768px) {
+  .book-table {
+    display: flex;
+    flex-direction: column;
+  }
+  .book-table .form-side {
+    width: 100%;
+  }
+  .book-table .image-side{
+    width: 100%;
+  }
+ }
+
+    </style>
+</head>
+<body>
+    <section class="book-table">
+  <div class="form-side">
+    <h2>BOOK A TABLE</h2>
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email Id">
+     <select>
+  <option>Select Persons</option>
+  <option>1 Person</option>
+  <option>2 Persons</option>
+  <option>4 Persons</option>
+  <option>6 Persons</option>
+</select>
+
+<select>
+  <option>Select Time</option>
+  <option>6:00 PM</option>
+  <option>7:00 PM</option>
+  <option>8:00 PM</option>
+  <option>9:00 PM</option>
+</select>
+      <textarea placeholder="Your Message..."></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <div class="image-side">
+    <img src="images/reser1.jpg" alt="Coffee Image 1">
+    <img src="images/reser2.jpg" alt="Coffee Image 2">
+  </div>
+</section>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
